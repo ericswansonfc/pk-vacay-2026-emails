@@ -1,0 +1,58 @@
+/* ===================================================================
+   PK Vacay 2026 — Colors, type, fonts
+   Fonts served from https://github.com/ericswansonfc/pk-2026-fonts
+   via jsDelivr so they survive Mailchimp / standalone email rendering.
+   =================================================================== */
+
+@font-face {
+  font-family: "Radwave";
+  src: url("https://cdn.jsdelivr.net/gh/ericswansonfc/pk-2026-fonts@main/RadwaveRegular.woff2") format("woff2"),
+       url("https://cdn.jsdelivr.net/gh/ericswansonfc/pk-2026-fonts@main/RadwaveRegular.woff") format("woff");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Neue Haas Grotesk Display Pro";
+  src: url("https://cdn.jsdelivr.net/gh/ericswansonfc/pk-2026-fonts@main/HaasGrotDisp-55Roman.woff2") format("woff2"),
+       url("https://cdn.jsdelivr.net/gh/ericswansonfc/pk-2026-fonts@main/HaasGrotDisp-55Roman.woff") format("woff");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Neue Haas Grotesk Display Pro";
+  src: url("https://cdn.jsdelivr.net/gh/ericswansonfc/pk-2026-fonts@main/HaasGrotDisp-56Italic.woff2") format("woff2"),
+       url("https://cdn.jsdelivr.net/gh/ericswansonfc/pk-2026-fonts@main/HaasGrotDisp-56Italic.woff") format("woff");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Neue Haas Grotesk Display Pro";
+  src: url("https://cdn.jsdelivr.net/gh/ericswansonfc/pk-2026-fonts@main/HaasGrotDisp-65Medium.woff2") format("woff2"),
+       url("https://cdn.jsdelivr.net/gh/ericswansonfc/pk-2026-fonts@main/HaasGrotDisp-65Medium.woff") format("woff");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  /* PK Vacay 2026 palette: dark ink, warm cream page, pale-gold accent. */
+  --pkv-ink:         rgb(24, 23, 23);
+  --pkv-ink-soft:    rgb(62, 59, 59);
+  --pkv-cream:       rgb(244, 239, 231);
+  --pkv-cream-2:     rgb(248, 241, 226);
+  --pkv-paper:       rgb(245, 245, 245);
+  --pkv-gold:        rgb(250, 233, 196);
+  --pkv-gold-soft:   rgb(225, 200, 163);
+
+  --pkv-fg-2:        rgb(178, 174, 175);
+
+  --pkv-line-soft:   rgba(244, 239, 231, 0.10);
+  --pkv-line:        rgba(244, 239, 231, 0.16);
+
+  --pkv-font-display: "Radwave", "Antonio", "Bebas Neue", sans-serif;
+  --pkv-font-body:    "Neue Haas Grotesk Display Pro", "Inter", "Helvetica Neue", system-ui, sans-serif;
+}
